@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@workspace/env": "*",
-    "resend": "^6.37.0"
+    "resend": "^6.40.1"
   },
   "devDependencies": {
     "@workspace/eslint": "*",
