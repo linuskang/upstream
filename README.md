@@ -1,3 +1,6 @@
+> [!NOTE]
+> Upstream is currently in maintenance mode whilst I'm busy with other things. This means that it will only receive critical security patches from time to time. I may add more features in the future..
+
 <p align="center">
   <img width="192" height="192" alt="192x192" src="https://github.com/user-attachments/assets/4c97f877-4fba-4146-885c-26f945bb6682" />
 </p>
