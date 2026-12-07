@@ -40,7 +40,7 @@
     "@types/react-dom": "^19",
     "@workspace/eslint": "*",
     "@workspace/typescript": "*",
-    "eslint": "^10",
+    "eslint": "^10.16.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
